@@ -1,0 +1,65 @@
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Warbler Deck", serif;
+  font-weight: 400;
+}
+
+body,
+p,
+a,
+li,
+span,
+div,
+input,
+textarea,
+select,
+button {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+}
+
+body {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #000;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+.password-header {
+    width: 100%;
+    max-width: 1500px;
+}
+
+
+.banner {
+    height: 100%;
+    min-height: 720px !important;
+}
+.banner__heading {
+  background: linear-gradient(
+    270deg,
+    rgba(0, 109, 119, 1) 0%,
+    rgba(0, 109, 119, 1) 50%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+.banner::after,
+.banner__media::after {
+  display: none;
+  content: none;
+}
+.banner__text p {
+  color: #5c5c5c;
+  text-align: left;
+  font-size: 25px;
+  line-height: 46px;
+  font-weight: 600;
+}
