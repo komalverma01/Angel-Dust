@@ -24,8 +24,8 @@
   endif
 -%}
 
-<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}">
-  <div class="page-width {{section.settings.custom-class }}">
+<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }} {{section.settings.custom-class }}">
+  <div class="page-width ">
     <div class="image-with-text image-with-text--{{ section.settings.content_layout }} isolate{% if settings.text_boxes_border_thickness > 0 and settings.text_boxes_border_opacity > 0 and settings.media_border_thickness > 0 and settings.media_border_opacity > 0 %} collapse-borders{% endif %}{% unless section.settings.color_scheme == section.settings.section_color_scheme and settings.media_border_thickness > 0 and settings.text_boxes_shadow_opacity == 0 and settings.text_boxes_border_thickness == 0 or settings.text_boxes_border_opacity == 0 %} collapse-corners{% endunless %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
       <div class="image-with-text__grid grid grid--gapless grid--1-col grid--{% if section.settings.desktop_image_width == 'medium' %}2-col-tablet{% else %}3-col-tablet{% endif %}{% if section.settings.layout == 'text_first' %} image-with-text__grid--reverse{% endif %}">
         <div class="image-with-text__media-item image-with-text__media-item--{{ section.settings.desktop_image_width }} image-with-text__media-item--{{ section.settings.desktop_content_position }} grid__item">
@@ -57,6 +57,33 @@
             {%- else -%}
               {{ 'detailed-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
             {%- endif -%}
+
+          <!-- IMAGE OVERLAY (3 TEXT BLOCKS) -->
+          {% if section.blocks.size > 0 %}
+            <div class="image-overlay">
+              <div class="image-overlay-inner">
+
+                {% for block in section.blocks %}
+                  {% if block.type == 'overlay_text' %}
+                    <div class="overlay-item" {{ block.shopify_attributes }}>
+                      
+                      {% if block.settings.icon != blank %}
+                        <div class="overlay-icon">
+                          <img src="{{ block.settings.icon | img_url: 'master' }}" alt="">
+                        </div>
+                      {% endif %}
+
+                      <div class="overlay-text">
+                        {{ block.settings.text }}
+                      </div>
+
+                    </div>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </div>
+          {% endif %}
+<!-- OVERLAY END -->
           </div>
         </div>
         <div class="image-with-text__text-item grid__item">
@@ -83,6 +110,11 @@
                 {%- when 'text' -%}
                   <div class="image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
                     {{ block.settings.text }}
+                  </div>
+                {%- when 'icon_with_text' -%}
+                  <div class="icon-text-container">
+                    <div class="cst-icon"><img src="{{ block.settings.icon | img_url: 'master' }}"></div>
+                    <div class="icon-text">{{ block.settings.icon-text }}</div>
                   </div>
                 {%- when 'button' -%}
                   {%- if block.settings.button_label != blank -%}
@@ -327,6 +359,39 @@
     }
   ],
   "blocks": [
+    {
+      "type": "icon_with_text",
+      "name": "icon with text",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "richtext",
+          "id": "icon-text",
+          "label": "Text"
+        }
+      ]
+    },
+     {
+    "type": "overlay_text",
+    "name": "Overlay text",
+    "limit": 3,
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "icon",
+        "label": "Icon"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      }
+    ]
+  },
     {
       "type": "heading",
       "name": "t:sections.image-with-text.blocks.heading.name",

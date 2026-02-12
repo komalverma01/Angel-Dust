@@ -13,10 +13,22 @@
   "sections": {
     "announcement-bar": {
       "type": "announcement-bar",
+      "blocks": {
+        "announcement_VAhMtx": {
+          "type": "announcement",
+          "settings": {
+            "text": "Is Angel Dust right for you? Learn more",
+            "link": "/#shopify-section-template--17763625238594__newsletter_wtbH9N"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_VAhMtx"
+      ],
       "settings": {
         "auto_rotate": false,
         "change_slides_speed": 5,
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83",
         "show_line_separator": true,
         "show_social": false,
         "enable_country_selector": false,
@@ -38,8 +50,8 @@
         "enable_language_selector": true,
         "enable_customer_avatar": true,
         "margin_bottom": 0,
-        "padding_top": 20,
-        "padding_bottom": 20
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     }
   },

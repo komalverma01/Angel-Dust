@@ -156,6 +156,7 @@
                 {%- endcase -%}
               </div>
             {%- endfor -%}
+            <div class="cst-footer-text">{{ section.settings.text }}</div>
           </div>
         {%- endif -%}
 
@@ -434,6 +435,11 @@
       "type": "header",
       "content": "t:sections.footer.settings.header__1.content",
       "info": "t:sections.footer.settings.header__1.info"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
     },
     {
       "type": "checkbox",

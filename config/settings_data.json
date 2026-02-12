@@ -9,8 +9,9 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/Screenshot_2_1_1.png",
+    "logo": "shopify://shop_images/angel_dust_assets-17_1.png",
     "logo_width": 150,
+    "favicon": "shopify://shop_images/angel_dust_assets-03-removebg-preview.png",
     "type_header_font": "dm_serif_display_n4",
     "heading_scale": 100,
     "type_body_font": "lato_n4",
@@ -107,13 +108,14 @@
     "sale_badge_color_scheme": "scheme-4",
     "sold_out_badge_color_scheme": "scheme-3",
     "brand_headline": "",
-    "brand_description": "<p></p>",
-    "brand_image_width": 100,
-    "social_facebook_link": "",
-    "social_instagram_link": "",
+    "brand_description": "<p>Subscribe for wellness tips, exclusive offers, and be the first to know about new products.</p>",
+    "brand_image": "shopify://shop_images/New_Project_2.png",
+    "brand_image_width": 200,
+    "social_facebook_link": "#",
+    "social_instagram_link": "#",
     "social_youtube_link": "",
     "social_tiktok_link": "",
-    "social_twitter_link": "",
+    "social_twitter_link": "#",
     "social_snapchat_link": "",
     "social_pinterest_link": "",
     "social_tumblr_link": "",
@@ -131,7 +133,7 @@
       "main-password-header": {
         "type": "main-password-header",
         "settings": {
-          "color_scheme": "scheme-1"
+          "color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83"
         }
       },
       "main-password-footer": {
@@ -147,16 +149,16 @@
         "settings": {
           "background": "#ffffff",
           "background_gradient": "",
-          "text": "#121212",
-          "button": "#121212",
+          "text": "#006d77",
+          "button": "#006d77",
           "button_label": "#ffffff",
-          "secondary_button_label": "#121212",
-          "shadow": "#121212"
+          "secondary_button_label": "#006d77",
+          "shadow": "#006d77"
         }
       },
       "scheme-2": {
         "settings": {
-          "background": "#f3f3f3",
+          "background": "#ffffff",
           "background_gradient": "",
           "text": "#121212",
           "button": "#121212",
@@ -178,7 +180,7 @@
       },
       "scheme-4": {
         "settings": {
-          "background": "#121212",
+          "background": "rgba(0,0,0,0)",
           "background_gradient": "",
           "text": "#ffffff",
           "button": "#ffffff",
@@ -218,6 +220,28 @@
           "button_label": "#83c4be",
           "secondary_button_label": "#83c4be",
           "shadow": "#83c4be"
+        }
+      },
+      "scheme-603ca4d3-d67b-4e9a-8ca1-0c6f8712f4de": {
+        "settings": {
+          "background": "#00474d",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#ffffff",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#ffffff",
+          "shadow": "#ffffff"
+        }
+      },
+      "scheme-828e024f-b236-4f06-a226-d6ee09ecd161": {
+        "settings": {
+          "background": "rgba(0,0,0,0)",
+          "background_gradient": "",
+          "text": "#121212",
+          "button": "#006d77",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#006d77",
+          "shadow": "#006d77"
         }
       }
     }

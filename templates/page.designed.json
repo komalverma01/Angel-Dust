@@ -1,0 +1,398 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_aqiJ6B": {
+      "type": "image-banner",
+      "blocks": {
+        "text_qwirKC": {
+          "type": "text",
+          "settings": {
+            "text": "RESEARCH-BACKED WELLNESS",
+            "text_style": "body"
+          }
+        },
+        "heading_DEGhYk": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Science of Female Hydration",
+            "heading_size": "h1"
+          }
+        },
+        "text_RhE94y": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Women's physiological needs shift daily. From hormonal fluctuations to metabolic variances, standard hydration formulas often miss the mark. We've decoded the specific requirements of the female body to optimize performance, cycle health, and daily vitality.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "text_qwirKC",
+        "heading_DEGhYk",
+        "text_RhE94y"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom-class": "cst-design-banner-sec",
+        "image": "shopify://shop_images/bnr_2.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "multicolumn_mQRagV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_PgUkC7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_1171274755_1.png",
+            "title": "<strong>Clean Ingredients</strong>",
+            "text": "<p>No artificial sweeteners, synthetic dyes, or hidden gums. Every molecule has a purpose.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KfAHRd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_1171274756.png",
+            "title": "Clinically Proven",
+            "text": "<p>Formulas tested for maximum<br/>absorption and metabolic synergy<br/>across all ages.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_6nmbkn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_1171274757.png",
+            "title": "Female Focused",
+            "text": "<p>Tailored to hormonal and metabolic<br/>needs, respecting the rhythm of your body.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_PgUkC7",
+        "column_KfAHRd",
+        "column_6nmbkn"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "custom-class": "cst-formula-sec",
+        "title": "",
+        "decs": "<h3><strong>Our Formula Philosophy</strong></h3><p>We prioritize clean, effective, and bioavailable ingredients. No synthetic fillers, just pure science- backed nutrients designed specifically for the female body.</p>",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "absorption_gap_dhwTLL": {
+      "type": "absorption-gap",
+      "blocks": {
+        "text_block_CBLYFa": {
+          "type": "text_block",
+          "settings": {
+            "text": "Not all supplements are created equal. Many formulas rely on inexpensive mineral oxides that may look good on a label but are poorly absorbed by the body. As a result, much of what you consume can pass through your system without delivering real benefits—leaving you with little more than expensive urine."
+          }
+        },
+        "text_block_WDnyqB": {
+          "type": "text_block",
+          "settings": {
+            "text": "We take a different approach by using citrate and chelated mineral forms, which are scientifically shown to be easier for the body to recognize, absorb, and utilize. These forms are gentler on digestion and more compatible with how your body naturally processes nutrients."
+          }
+        },
+        "text_block_8h8VGc": {
+          "type": "text_block",
+          "settings": {
+            "text": "The result? Better bioavailability, better absorption, and better results. Every ingredient is chosen not just for what it is, but for how effectively your body can actually use it—so your daily supplement truly works for you, not against you."
+          }
+        }
+      },
+      "block_order": [
+        "text_block_CBLYFa",
+        "text_block_WDnyqB",
+        "text_block_8h8VGc"
+      ],
+      "name": "Absorption Gap",
+      "settings": {
+        "heading": "The Absorption Gap: Bioavailability Matters",
+        "image": "shopify://shop_images/Placeholder_Image.png",
+        "bg_color": "#1b7f84",
+        "custom_css_class": "cst--absorption-sec"
+      }
+    },
+    "multicolumn_mLFxKg": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_dYAMjD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_112.png",
+            "title": "Pink Himalayan Salt",
+            "text": "<p>HYDRATION & MINERALS</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KgTkbE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_113.png",
+            "title": "Raspberry Leaf",
+            "text": "<p>HORMONAL BALANCE</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_NgEfP9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_114.png",
+            "title": "Citrate Electrolytes",
+            "text": "<p>MAX ABSORPTION</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_piUc6z": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_115.png",
+            "title": "Vitamin B-Complex",
+            "text": "<p>METABOLIC ENERGY</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_dYAMjD",
+        "column_KgTkbE",
+        "column_NgEfP9",
+        "column_piUc6z"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "custom-class": "cst-ingredient-sec",
+        "title": "Ingredient Deep<br> Dive",
+        "decs": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "circle",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_q6FE3e": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xymRLj": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Silent Gap",
+            "heading_size": "h1"
+          }
+        },
+        "text_ryn67b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Studies show over 70% of women are deficient in at least one key micronutrient essential for hydration and energy. We've targeted the three most critical gaps:</p>",
+            "text_style": "body"
+          }
+        },
+        "button_tpNVBm": {
+          "type": "button",
+          "settings": {
+            "button_label": "Try Angeldust Today",
+            "button_link": "#",
+            "button_style_secondary": false
+          }
+        },
+        "overlay_text_YFxM7a": {
+          "type": "overlay_text",
+          "settings": {
+            "text": "<h4>01 Iron & Ferritin</h4><p>Essential for oxygen transport and fighting menstrual-related fatigue.</p>"
+          }
+        },
+        "overlay_text_FwkdVY": {
+          "type": "overlay_text",
+          "settings": {
+            "text": "<h4>02 Magnesium Citrate</h4><p>Critical for over 300 biochemical reactions and muscle relaxation.</p>"
+          }
+        },
+        "overlay_text_rwi67X": {
+          "type": "overlay_text",
+          "settings": {
+            "text": "<h4>03 Active Folate</h4><p>Crucial for cellular repair and reproductive system support.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xymRLj",
+        "text_ryn67b",
+        "button_tpNVBm",
+        "overlay_text_YFxM7a",
+        "overlay_text_FwkdVY",
+        "overlay_text_rwi67X"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom-class": "cst-silent-sec",
+        "image": "shopify://shop_images/image.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GQ7YxT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_pwEEBn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Still have questions?",
+            "heading_size": "h1"
+          }
+        },
+        "text_MfhJcq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our team of clinical experts is here to help you find the right routine for your goals.</p>"
+          }
+        },
+        "button_Ufd8YR": {
+          "type": "button",
+          "settings": {
+            "button_label": "Email Support →",
+            "button_link": "#",
+            "button_style_secondary": false,
+            "button_label_2": "Live Chat →",
+            "button_link_2": "#",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_pwEEBn",
+        "text_MfhJcq",
+        "button_Ufd8YR"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "custom-class": "cst-que-sec",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_featured_blog_wNf7EL": {
+      "type": "custom-featured-blog",
+      "blocks": {
+        "article_amfiiA": {
+          "type": "article",
+          "settings": {
+            "article": "clinic/clinical-expertise",
+            "button_label": "Read more →",
+            "button_link": "#"
+          }
+        },
+        "article_9VjCfk": {
+          "type": "article",
+          "settings": {
+            "article": "clinic/pure-formulation",
+            "button_label": "Read more →",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "article_amfiiA",
+        "article_9VjCfk"
+      ],
+      "name": "Custom Featured Blog",
+      "settings": {
+        "blog": "",
+        "post_limit": 2,
+        "heading": "Why Hydration Matters \nThe Clinical Perspective",
+        "subtext": "<p>In the operating room, we saw firsthand how women's physiological needs are often secondary in medical formulation. We obsessed over clean, effective electrolytes that work at a cellular level, specifically tailored for the female hormonal profile.</p>",
+        "heading_size": "h1",
+        "columns_desktop": 2,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_css_class": "cst-hydrat-sec"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_aqiJ6B",
+    "multicolumn_mQRagV",
+    "absorption_gap_dhwTLL",
+    "multicolumn_mLFxKg",
+    "image_with_text_q6FE3e",
+    "rich_text_GQ7YxT",
+    "custom_featured_blog_wNf7EL"
+  ]
+}

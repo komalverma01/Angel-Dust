@@ -74,7 +74,7 @@
 
   {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
   <div class="page-width">
-    <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
+    <div class="product {{section.settings.custom-class}} product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
       <div class="grid__item product__media-wrapper">
         {% render 'product-media-gallery', variant_images: variant_images %}
       </div>
@@ -2090,6 +2090,11 @@
   ],
   "settings": [
     {
+      "type":"text",
+      "id":"custom-class",
+      "label":"custom class"
+    },
+    {
       "type": "checkbox",
       "id": "enable_sticky_info",
       "default": true,
@@ -2266,3 +2271,15 @@
   ]
 }
 {% endschema %}
+<script>
+  $(document).ready(function(){  
+        $('.product__media-list').slick({  
+        dots: true,
+        autoplay:false,
+        slidesToShow: 1,
+        slidesToScroll: 1, 
+        infinite : false,
+        arrow: true
+      });  
+      });
+</script>
